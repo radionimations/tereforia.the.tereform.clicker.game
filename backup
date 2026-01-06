@@ -1,0 +1,29 @@
+import tkinter as tk
+window = tk.Tk()
+window.title("Main Menu")
+window.geometry("2000x1000")
+window.configure(bg="navy blue")
+def mainmenu():
+    label = tk.Label(text="Tereforia", width=100, font=("Helvetica", 12), bg="navy blue", fg="white")
+    startbut = tk.Button(text="Start", width=20, height=2, bg="white", fg="navy blue", command=lambda: start_program())
+    label.pack(pady=300)
+    startbut.pack(pady=0)
+    window.mainloop()
+def breakingnews():
+    breakingnewsscreen = tk.Tk()
+    breakingnewsscreen.title("Breaking News")
+    breakingnewsscreen.geometry("2000x500")
+    breakingnewsscreen.configure(bg="dark red")
+    label = tk.Label(text="", width=100, font=("Helvetica", 12), bg="navy blue", fg="white")
+    startbut = tk.Button(text="Start", width=20, height=2, bg="white", fg="navy blue", command=lambda: start_program())
+    label.pack(pady=300)
+    startbut.pack(pady=0)
+    breakingnewsscreen.mainloop()
+
+def start_program():
+    try:
+        window.destroy()
+    except Exception:
+        pass
+    breakingnews()
+mainmenu()
